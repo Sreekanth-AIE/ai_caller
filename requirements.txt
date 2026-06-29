@@ -1,0 +1,25 @@
+groq
+numpy
+scipy
+pandas
+
+# Audio Processing
+sounddevice
+soundfile
+webrtcvad
+pygame
+
+# LLM & Agent Framework
+langgraph
+
+# Web Framework & UI
+streamlit
+# plotly
+
+# Utilities
+python-dotenv
+requests
+
+# api
+fastapi
+uvicorn
